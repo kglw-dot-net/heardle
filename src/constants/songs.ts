@@ -617,4 +617,5 @@ export const songs :Song[] = [
   { artist: "King Gizzard and the Lizard Wizard", name: "Work This Time", youtubeId: "QDqgyxw0igs" },
   { artist: "King Gizzard and the Lizard Wizard", name: "Swan Song", youtubeId: "1ptD_ooY174" },
   { artist: "King Gizzard and the Lizard Wizard", name: "Invisible Face", youtubeId: "ekXb74bUbRM" },
-  { artist: "King Gizzard and the Lizard Wizard", name: "God Is Calling Me Back Home", youtubeId: "SCcm5o84Wv4" },
+  { artist: "King Gizzard and the Lizard Wizard", name: "God Is Calling Me Back Home", youtubeId: "SCcm5o84Wv4" }
+];
