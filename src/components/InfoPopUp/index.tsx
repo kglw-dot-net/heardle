@@ -28,7 +28,7 @@ export function InfoPopUp({ onClose }: Props) {
           <p>Answer in as few tries as possible and share your score!</p>
         </Styled.Section>
         <Styled.Section>
-          <p>Contains most songs up to Demos 7 + 8.</p>
+          <p>Contains most songs up to Entropy.</p>
         </Styled.Section>
         <Styled.Section>
           <p>Report issues to u/TimelandIsWacky. Template by <a href="https://github.com/sarvarghese/youtube-heardle-template" target="_blank" rel="noreferrer">sarvarghese.</a></p>
